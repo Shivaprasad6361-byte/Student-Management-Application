@@ -5,3 +5,4 @@ class Student:
     def display(self):
         print("Student Name:", self.name)
         print("Student ID:", self.student_id)
+        print("Student record displayed successfully")
