@@ -1,1 +1,1 @@
-print("Welcome to Student Management Application")
+print("Welcome to Student Management System - Conflict Resolved")
